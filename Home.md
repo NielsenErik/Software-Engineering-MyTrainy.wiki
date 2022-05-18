@@ -8,5 +8,7 @@ Project members:
 Project idea:
 This project aim is to create an application that will help users to organize their training plan and log 
 
+Product Backlog:
+https://docs.google.com/spreadsheets/d/10ZQVHjzyrX_PqDOUtLjehoSv4LrDmQ5o_mbxPtVAdh0/edit?usp=sharing
 
 
