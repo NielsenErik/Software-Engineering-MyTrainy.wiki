@@ -15,7 +15,7 @@ This project aim is to create an application that will help users to organize th
 Repository presenta la seguente organizzazione:
 * file principale di avvio index.js
 * cartella app:
-* * ciao
+  * ciao
 
 
 ### Strategia di Branching:
