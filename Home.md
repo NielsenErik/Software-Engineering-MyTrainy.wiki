@@ -12,6 +12,10 @@ This project aim is to create an application that will help users to organize th
 * Github repository: https://github.com/NielsenErik/Software-Engineering-MyTrainy
 
 ### Organizzazione repository:
+Repository presenta la seguente organizzazione:
+* file principale di avvio index.js
+* cartella app:
+* * ciao
 
 
 ### Strategia di Branching:
