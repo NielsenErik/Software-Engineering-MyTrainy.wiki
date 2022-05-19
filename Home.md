@@ -37,12 +37,12 @@ https://docs.google.com/spreadsheets/d/10ZQVHjzyrX_PqDOUtLjehoSv4LrDmQ5o_mbxPtVA
 https://docs.google.com/spreadsheets/d/1IH-LNPQ1FaJrXZpxEyhvucPCZsyZSWiqenKY2zZ4Gt8/edit?usp=sharing
 
 ### Sezione Sprint #1:
-* Goal:
+* Goal: https://docs.google.com/document/d/1nWT-yqiY4vtXprA6thbddeZYivDC0fnNGryM2PL_iUA/edit?usp=sharing
 * Sprint Planning: https://docs.google.com/spreadsheets/d/1F_EXhyJsmWuIcHBM_2EPQYCyLe3pM8wGuwB-t7w9_Yw/edit?usp=sharing
 * Test Cases: https://docs.google.com/spreadsheets/d/1IH-LNPQ1FaJrXZpxEyhvucPCZsyZSWiqenKY2zZ4Gt8/edit?usp=sharing
-* Sprint Review:
-* Product Backlog refinement:
-* Sprint retrospective:
+* Sprint Review: https://docs.google.com/document/d/1nWT-yqiY4vtXprA6thbddeZYivDC0fnNGryM2PL_iUA/edit?usp=sharing
+* Product Backlog refinement: https://docs.google.com/document/d/1nWT-yqiY4vtXprA6thbddeZYivDC0fnNGryM2PL_iUA/edit?usp=sharing
+* Sprint retrospective: https://docs.google.com/document/d/1nWT-yqiY4vtXprA6thbddeZYivDC0fnNGryM2PL_iUA/edit?usp=sharing
 
 
 > 1. 
