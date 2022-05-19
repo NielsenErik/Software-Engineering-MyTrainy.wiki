@@ -22,7 +22,9 @@ Repository presenta la seguente organizzazione:
   * index.html, pagina front-end di login e reindirizzamento
   * registration.html, pagina front-end di registrazione
   * script.js, file di middleware tra front-end e back-end
-
+* db: parte di back-end con mongoDB
+* errors: costumizza gli errori
+* middleware: gestisce errori middleware
 
 ### Strategia di Branching:
 
