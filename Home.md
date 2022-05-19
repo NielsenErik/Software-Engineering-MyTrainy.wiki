@@ -15,7 +15,13 @@ This project aim is to create an application that will help users to organize th
 Repository presenta la seguente organizzazione:
 * file principale di avvio index.js
 * cartella app:
- * ciao
+  * app.js redirige routing
+  *authentication.js, card.js, tokenchecker.js, user.js sono file di back-end delle relative componenti
+  *models, è la cartella che contiene i modelli per il database
+* cartella static:
+  *index.html, pagina front-end di login e reindirizzamento
+  *registration.html, pagina front-end di registrazione
+  *script.js, file di middleware tra front-end e back-end
 
 
 ### Strategia di Branching:
