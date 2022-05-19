@@ -9,11 +9,11 @@
 This project aim is to create an application that will help users to organize their training plan and log 
 
 ## Links:
-### -Github repository: https://github.com/NielsenErik/Software-Engineering-MyTrainy
+-Github repository: https://github.com/NielsenErik/Software-Engineering-MyTrainy
 
 ## Organizzazione repository:
 
-### Strategia di Branching:
+## Strategia di Branching:
 
 ## Product Backlog:
 https://docs.google.com/spreadsheets/d/10ZQVHjzyrX_PqDOUtLjehoSv4LrDmQ5o_mbxPtVAdh0/edit?usp=sharing
@@ -24,11 +24,11 @@ https://docs.google.com/spreadsheets/d/10ZQVHjzyrX_PqDOUtLjehoSv4LrDmQ5o_mbxPtVA
 https://docs.google.com/spreadsheets/d/1IH-LNPQ1FaJrXZpxEyhvucPCZsyZSWiqenKY2zZ4Gt8/edit?usp=sharing
 
 ## Sezione Sprint #1:
-### -Goal:
-### -Sprint Planning: https://docs.google.com/spreadsheets/d/10ZQVHjzyrX_PqDOUtLjehoSv4LrDmQ5o_mbxPtVAdh0/edit?usp=sharing
-### -Test Cases:
-### -Sprint Review:
-### -Product Backlog refinement:
-### -Sprint retrospective:
+-Goal:
+-Sprint Planning: https://docs.google.com/spreadsheets/d/10ZQVHjzyrX_PqDOUtLjehoSv4LrDmQ5o_mbxPtVAdh0/edit?usp=sharing
+-Test Cases:
+-Sprint Review:
+-Product Backlog refinement:
+-Sprint retrospective:
 
 
