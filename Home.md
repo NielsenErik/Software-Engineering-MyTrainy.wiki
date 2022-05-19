@@ -11,4 +11,7 @@ This project aim is to create an application that will help users to organize th
 Product Backlog:
 https://docs.google.com/spreadsheets/d/10ZQVHjzyrX_PqDOUtLjehoSv4LrDmQ5o_mbxPtVAdh0/edit?usp=sharing
 
+Test Cases: 
+https://docs.google.com/spreadsheets/d/1IH-LNPQ1FaJrXZpxEyhvucPCZsyZSWiqenKY2zZ4Gt8/edit?usp=sharing
+
 
