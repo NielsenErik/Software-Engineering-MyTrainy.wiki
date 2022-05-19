@@ -2,7 +2,7 @@ Welcome to the Software-Engineering-MyTrainy wiki!
 
 Project members:
 * Erik Nielsen 209300 https://github.com/NielsenErik; 
-* Giulia Panozzo 211315;
+* Giulia Panozzo 211315 https://github.com/giuliapanozzo
 * Nicola Gianuzzi 209309.
 
 Project idea:
