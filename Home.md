@@ -3,7 +3,7 @@
 ### Project members:
 * Erik Nielsen 209300 https://github.com/NielsenErik; 
 * Giulia Panozzo 211315 https://github.com/giuliapanozzo
-* Nicola Gianuzzi 209309.
+* Nicola Gianuzzi 209309 https://github.com/NicolaGianuzzi
 
 ### Project idea:
 This project aim is to create an application that will help users to organize their training plan and log 
