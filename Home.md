@@ -6,7 +6,7 @@
 * Nicola Gianuzzi 209309 https://github.com/NicolaGianuzzi
 
 ### Project idea:
-This project aim is to create an application that will help users to organize their training plan and log 
+La finalità di questo progetto è quella di creare un'applicazione che possa aiutare l'utente ad organizzare e pianificare i propri allenamenti.
 
 ### Links:
 * Github repository: https://github.com/NielsenErik/Software-Engineering-MyTrainy
