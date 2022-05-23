@@ -17,7 +17,7 @@ Repository presenta la seguente organizzazione:
 * file principale di avvio index.js
 * directory app:
   * app.js redirige routing
-  * authentication.js, card.js, tokenchecker.js, user.js sono file di back-end delle relative componenti
+  * authentication.js, getCard.js, card.js, tokenchecker.js, user.js sono file di back-end delle relative componenti
   * models, è la cartella che contiene i modelli per il database
 * directory static:
   * index.html, pagina front-end di login e reindirizzamento
