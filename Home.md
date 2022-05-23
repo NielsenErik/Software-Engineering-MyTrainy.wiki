@@ -1,7 +1,7 @@
 # Welcome to the Software-Engineering-MyTrainy wiki!
 
 ### Project members:
-* Erik Nielsen 209300 https://github.com/NielsenErik; 
+* Erik Nielsen 209300 https://github.com/NielsenErik 
 * Giulia Panozzo 211315 https://github.com/giuliapanozzo
 * Nicola Gianuzzi 209309 https://github.com/NicolaGianuzzi
 
@@ -27,6 +27,7 @@ Repository presenta la seguente organizzazione:
 * directory middleware: gestisce errori middleware
 
 ### Strategia di Branching:
+Con il fine di evitare conflitti all' interno del branch Master, sono statie creati che branch *_Development per i ciascuno degli sviluppatori del codice, in particolare i branch Erik_Development e Giulia_Development
 
 ### Product Backlog:
 https://docs.google.com/spreadsheets/d/10ZQVHjzyrX_PqDOUtLjehoSv4LrDmQ5o_mbxPtVAdh0/edit?usp=sharing
