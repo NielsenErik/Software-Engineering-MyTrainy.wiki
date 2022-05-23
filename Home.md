@@ -33,8 +33,13 @@ Con il fine di evitare conflitti all' interno del branch Master, sono stati crea
 ### Product Backlog:
 https://docs.google.com/spreadsheets/d/10ZQVHjzyrX_PqDOUtLjehoSv4LrDmQ5o_mbxPtVAdh0/edit?usp=sharing
 
-### Definizione di done:
-
+### Definizione di Done:
+All'interno del gruppo è stata pensata questa definizione di Done formata dai seguenti punti:
+* documentazione del codice presente e aggiornata 
+* principali funzionalità testate a un 70%
+* revisione del codice effettuata
+* caricamento del codice su GitHub
+* singolo componente del gruppo ritiene le precedenti condizioni rispettate 
 
 ### Test Cases: 
 https://docs.google.com/spreadsheets/d/1IH-LNPQ1FaJrXZpxEyhvucPCZsyZSWiqenKY2zZ4Gt8/edit?usp=sharing
