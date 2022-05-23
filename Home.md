@@ -27,7 +27,7 @@ Repository presenta la seguente organizzazione:
 * directory middleware: gestisce errori middleware
 
 ### Strategia di Branching:
-Con il fine di evitare conflitti all' interno del branch Master, sono statie creati che branch *_Development per i ciascuno degli sviluppatori del codice, in particolare i branch Erik_Development e Giulia_Development
+Con il fine di evitare conflitti all' interno del branch Master, sono stati creati i branch *_Development per ciascuno degli sviluppatori del codice, in particolare i branch Erik_Development e Giulia_Development
 
 ### Product Backlog:
 https://docs.google.com/spreadsheets/d/10ZQVHjzyrX_PqDOUtLjehoSv4LrDmQ5o_mbxPtVAdh0/edit?usp=sharing
