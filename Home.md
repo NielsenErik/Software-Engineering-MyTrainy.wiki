@@ -57,7 +57,7 @@ https://docs.google.com/spreadsheets/d/1bjLI2JFOFnb-mAC2QKEo1FgJqTuTgeNN4zYyF7wv
 ### Sezione Sprint #2: 
 * Goal: 
 * Sprint Planning and Review: 
-* Backlog Sprint#2 e Burndown Chart: 
+* Backlog Sprint#2 e Burndown Chart: https://docs.google.com/spreadsheets/d/1MS7RM3qK9RRJbRlvtQOV7GF9fySM_PlJJVDDW1bsW10/edit?usp=sharing
 * Product Backlog refinement: 
 * Sprint retrospective: 
 
