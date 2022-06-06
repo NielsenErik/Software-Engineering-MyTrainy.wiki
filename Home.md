@@ -27,8 +27,10 @@ Repository presenta la seguente organizzazione:
 * directory errors: costumizza gli errori
 * directory middleware: gestisce errori middleware
 
-### Strategia di Branching:
+### Strategia di Branching Sprint #1:
 Con il fine di evitare conflitti all' interno del branch Master, sono stati creati i branch *_Development per ciascuno degli sviluppatori del codice, in particolare i branch Erik_Development e Giulia_Development
+
+### Strategia di Branching Sprint #2:
 
 ### Product Backlog:
 https://docs.google.com/spreadsheets/d/10ZQVHjzyrX_PqDOUtLjehoSv4LrDmQ5o_mbxPtVAdh0/edit?usp=sharing
@@ -51,6 +53,8 @@ https://docs.google.com/spreadsheets/d/1bjLI2JFOFnb-mAC2QKEo1FgJqTuTgeNN4zYyF7wv
 * Sprint Review: https://docs.google.com/document/d/1nWT-yqiY4vtXprA6thbddeZYivDC0fnNGryM2PL_iUA/edit?usp=sharing
 * Product Backlog refinement: https://docs.google.com/document/d/1nWT-yqiY4vtXprA6thbddeZYivDC0fnNGryM2PL_iUA/edit?usp=sharing
 * Sprint retrospective: https://docs.google.com/document/d/1nWT-yqiY4vtXprA6thbddeZYivDC0fnNGryM2PL_iUA/edit?usp=sharing
+
+### Sezione Sprint #2: 
 
 
 > 1. 
