@@ -42,7 +42,7 @@ All'interno del gruppo è stata pensata questa definizione di Done formata dai s
 * singolo componente del gruppo ritiene le precedenti condizioni rispettate 
 
 ### Test Cases: 
-https://docs.google.com/spreadsheets/d/1IH-LNPQ1FaJrXZpxEyhvucPCZsyZSWiqenKY2zZ4Gt8/edit?usp=sharing
+https://docs.google.com/spreadsheets/d/1bjLI2JFOFnb-mAC2QKEo1FgJqTuTgeNN4zYyF7wvnPA/edit?usp=sharing
 
 ### Sezione Sprint #1:
 * Goal: https://docs.google.com/document/d/1nWT-yqiY4vtXprA6thbddeZYivDC0fnNGryM2PL_iUA/edit?usp=sharing
