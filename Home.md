@@ -55,10 +55,10 @@ https://docs.google.com/spreadsheets/d/1bjLI2JFOFnb-mAC2QKEo1FgJqTuTgeNN4zYyF7wv
 * Sprint retrospective: https://docs.google.com/document/d/1nWT-yqiY4vtXprA6thbddeZYivDC0fnNGryM2PL_iUA/edit?usp=sharing
 
 ### Sezione Sprint #2: 
-* Goal: 
-* Sprint Planning and Review: 
+* Goal: https://docs.google.com/document/d/12PFC0hLgobUNAOR2gbLn9Q5uSWnjEbpjqgSXp-8kjxA/edit?usp=sharing
+* Sprint Planning and Review: https://docs.google.com/spreadsheets/d/1cK0C46GVHuEiy-oEUNTrP1AnpzcMW_6ZPbByYqf_ZaU/edit?usp=sharing
 * Backlog Sprint#2 e Burndown Chart: https://docs.google.com/spreadsheets/d/1MS7RM3qK9RRJbRlvtQOV7GF9fySM_PlJJVDDW1bsW10/edit?usp=sharing
-* Product Backlog refinement: 
-* Sprint retrospective: 
+* Product Backlog refinement: https://docs.google.com/document/d/12PFC0hLgobUNAOR2gbLn9Q5uSWnjEbpjqgSXp-8kjxA/edit?usp=sharing
+* Sprint retrospective: https://docs.google.com/document/d/12PFC0hLgobUNAOR2gbLn9Q5uSWnjEbpjqgSXp-8kjxA/edit?usp=sharing
 
 > 1. 
