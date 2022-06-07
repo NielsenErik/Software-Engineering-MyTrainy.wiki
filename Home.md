@@ -14,7 +14,7 @@ La finalità di questo progetto è quella di creare un'applicazione che possa ai
 * Heroku deploy: https://mytrainy.herokuapp.com/ 
 
 ### Organizzazione repository sprint #1:
-Repository presenta la seguente organizzazione:
+La Repository presenta la seguente organizzazione:
 * file principale di avvio index.js
 * directory app:
   * app.js redirige routing
@@ -33,7 +33,7 @@ Dato l' apporto improvviso di codice per la componente di front-end sviluppata i
 * Client: qui risiede tutta la componente front-end sviluppata con react del servizio.
   * files App.js, index.js: contengono tutto il routing ai components e ai pages di react
   * directory public: presenta le semplici pagine static in html che fungono da collegamento a tutte la pagine di react
-  * directory src: contiente tutte le directory e i file di react components, pages, bootstrap e css
+  * directory src: contiene tutte le directory e i file di react components, pages, bootstrap e css
 * Server: contiene tutta la parte di server del servizio, la struttura interna a questa cartella è la medesima presente nello sprint #1 (ci sono componenti di back-end nuove per i programmi e per i corsi)
 
 ### Strategia di Branching Sprint #1:
