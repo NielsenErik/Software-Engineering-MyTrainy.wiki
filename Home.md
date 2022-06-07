@@ -33,7 +33,7 @@ Dato l' apporto improvviso di codice per la componente di front-end sviluppata i
   * files App.js, index.js: contnengono tutto il routing ai coponents e ai pages di react
   * directory public: presenta le semplici pagine static in html che fungono da collegamento a tutte la pagine di react
   * direcotry src: contiente tutte le directory e i file di react components, pages, bootstrap e css
-*Server: contiene tutta la parte di server del servizio, la struttura interna a questa cartella è la medisima presente nello sprint #1
+* Server: contiene tutta la parte di server del servizio, la struttura interna a questa cartella è la medisima presente nello sprint #1
 
 ### Strategia di Branching Sprint #1:
 Con il fine di evitare conflitti all' interno del branch Master, sono stati creati i branch *_Development per ciascuno degli sviluppatori del codice, in particolare i branch Erik_Development e Giulia_Development
