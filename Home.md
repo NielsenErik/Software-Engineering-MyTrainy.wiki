@@ -31,10 +31,10 @@ Repository presenta la seguente organizzazione:
 ### Organizzazione repository sprint #2:
 Dato l' apporto improvviso di codice per la componente di front-end sviluppata in react, la repository è stata riorganizzata nel seguente modo:
 * Client: qui risiede tutta la componente front-end sviluppata con react del servizio.
-  * files App.js, index.js: contnengono tutto il routing ai coponents e ai pages di react
+  * files App.js, index.js: contengono tutto il routing ai components e ai pages di react
   * directory public: presenta le semplici pagine static in html che fungono da collegamento a tutte la pagine di react
-  * direcotry src: contiente tutte le directory e i file di react components, pages, bootstrap e css
-* Server: contiene tutta la parte di server del servizio, la struttura interna a questa cartella è la medisima presente nello sprint #1
+  * directory src: contiente tutte le directory e i file di react components, pages, bootstrap e css
+* Server: contiene tutta la parte di server del servizio, la struttura interna a questa cartella è la medesima presente nello sprint #1 (ci sono componenti di back-end nuove per i programmi e per i corsi)
 
 ### Strategia di Branching Sprint #1:
 Con il fine di evitare conflitti all' interno del branch Master, sono stati creati i branch *_Development per ciascuno degli sviluppatori del codice, in particolare i branch Erik_Development e Giulia_Development
