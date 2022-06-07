@@ -42,6 +42,11 @@ Con il fine di evitare conflitti all' interno del branch Master, sono stati crea
 ### Strategia di Branching Sprint #2:
 In quanto la fase di svuluppo è diventata più complessa e data la presenza di più collaboratori in questo sprint, è stato deciso di creare un branch per ogni singola nuova funzionalità o per ogni singolo processo in fase di sviluppo, ad esempio nel grafico dei branch si potrà notare come ci siano branch come "program" con una durata di sviluppo limitata, mentre branch di testing o di deploy, a causa di un lungo debugging, hanno una serie di commit più lunga.
 
+### Stack tecnologico utilizzato: 
+Abbiamo utilizzato lo stack tecnologico di tipologia MERN, costituito da uno stack JavaScript. È composto da 4 tecnologie: MongoDB, Express.js, React e Node.js. 
+Uno dei maggiori vantaggi è la possibilità di creare applicazioni web caratterizzate da interfacce utente interattive.
+MERN segue il tradizionale modello di architettura a 3 livello, incluso il livello di visualizzazione front-end (React.js), il livello dell'applicazione (Express.js e Node.js) e il livello del database (MongoDB). 
+
 ### Product Backlog:
 https://docs.google.com/spreadsheets/d/101tVejjjR3Dt12v4R_bqRnZfax92FSRIUxuyqtZy57s/edit?usp=sharing
 
