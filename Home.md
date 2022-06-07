@@ -76,4 +76,8 @@ https://docs.google.com/spreadsheets/d/1bjLI2JFOFnb-mAC2QKEo1FgJqTuTgeNN4zYyF7wv
 * Product Backlog refinement: https://docs.google.com/document/d/12PFC0hLgobUNAOR2gbLn9Q5uSWnjEbpjqgSXp-8kjxA/edit?usp=sharing
 * Sprint retrospective: https://docs.google.com/document/d/12PFC0hLgobUNAOR2gbLn9Q5uSWnjEbpjqgSXp-8kjxA/edit?usp=sharing
 
+### Sezione finale:
+* Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato: https://docs.google.com/document/d/160UnAVzo5ID9pO8hTWoLLd_Dm135NsTrka-W8syCDSM/edit?usp=sharing
+* Conclusioni: https://docs.google.com/document/d/160UnAVzo5ID9pO8hTWoLLd_Dm135NsTrka-W8syCDSM/edit?usp=sharing
+
 > 1. 
