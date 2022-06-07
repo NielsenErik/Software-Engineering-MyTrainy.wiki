@@ -25,7 +25,7 @@ La Repository presenta la seguente organizzazione:
   * registration.html, pagina front-end di registrazione
   * script.js, file di middleware tra front-end e back-end
 * directory db: parte di back-end con mongoDB
-* directory errors: costumizza gli errori
+* directory errors: customizza gli errori
 * directory middleware: gestisce errori middleware
 
 ### Organizzazione repository sprint #2:
