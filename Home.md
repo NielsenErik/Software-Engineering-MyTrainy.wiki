@@ -11,6 +11,7 @@ La finalità di questo progetto è quella di creare un'applicazione che possa ai
 ### Links:
 * Github repository: https://github.com/NielsenErik/Software-Engineering-MyTrainy
 * Apiary: https://mytrainyopenapi.docs.apiary.io/#
+* Heroku deploy: https://mytrainy.herokuapp.com/ 
 
 ### Organizzazione repository sprint #1:
 Repository presenta la seguente organizzazione:
